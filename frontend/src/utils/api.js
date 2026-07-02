@@ -3,7 +3,7 @@ import { store } from '../redux/store'
 import { setToken, logout } from '../redux/slices/authSlice'
 
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: `${import.meta.env.VITE_SERVER_URL}/api`,
   withCredentials: true
 })
 
